@@ -4,7 +4,7 @@
   "description": "Este proyecto tiene como objetivo automatizar pruebas funcionales de la página web Sauce Demo utilizando Playwright y Cucumber con JavaScript.",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "cucumber-js"
   },
   "keywords": [],
   "author": "",
