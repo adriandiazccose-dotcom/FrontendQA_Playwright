@@ -124,3 +124,14 @@ Las capturas de pantalla de las pruebas ejecutadas se encuentran almacenadas en 
 ## 10. Autor
 
 Proyecto desarrollado como parte del desafío de automatización de pruebas QA.
+
+## Resultados de las pruebas
+
+Las pruebas automatizadas se ejecutaron correctamente
+utilizando Playwright y Cucumber.
+
+- Escenarios ejecutados: 4
+- Escenarios aprobados: 4
+- Escenarios fallidos: 0
+- Pasos aprobados: 27
+- Estado final: PASS
