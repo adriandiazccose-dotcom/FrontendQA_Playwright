@@ -4,7 +4,7 @@
 
 Este proyecto tiene como objetivo automatizar pruebas funcionales de la página web Sauce Demo utilizando Playwright y Cucumber con JavaScript.
 
-Se utiliza el modelo Page Object Model (POM) para organizar el código y facilitar el mantenimiento de las pruebas.
+Se utiliza el patrón de diseño Page Object Model (POM) para organizar el código, facilitar su mantenimiento y mejorar la reutilización de los elementos de prueba.
 
 ## 2. Tecnologías utilizadas
 
@@ -21,6 +21,13 @@ Se utiliza el modelo Page Object Model (POM) para organizar el código y facilit
 ```text
 FrontendQA_Playwright/
 │
+├── evidencias/
+│   ├── carrito.png
+│   ├── checkout.png
+│   ├── ejecucion_general.png
+│   ├── login_exitoso.png
+│   └── usuario_bloqueado.png
+│
 ├── features/
 │   ├── step-definitions/
 │   │   └── login.steps.js
@@ -33,11 +40,11 @@ FrontendQA_Playwright/
 │   ├── CartPage.js
 │   └── CheckoutPage.js
 │
-├── support/
 ├── cucumber.js
 ├── package.json
 ├── package-lock.json
-└── .gitignore
+├── .gitignore
+└── README.md
 ```
 
 ## 4. Instalación
@@ -48,7 +55,7 @@ Clonar el repositorio:
 git clone https://github.com/adriandiazccose-dotcom/FrontendQA_Playwright.git
 ```
 
-Ingresar a la carpeta:
+Ingresar a la carpeta del proyecto:
 
 ```bash
 cd FrontendQA_Playwright
@@ -65,20 +72,29 @@ npm install
 Para ejecutar los escenarios automatizados:
 
 ```bash
+npm test
+```
+
+También se puede ejecutar directamente con:
+
+```bash
 npx cucumber-js
 ```
 
 ## 6. Casos de prueba implementados
 
 ### Inicio de sesión
+
 - Verificar el inicio de sesión con credenciales válidas.
 - Verificar el comportamiento del usuario bloqueado.
 
 ### Carrito de compras
+
 - Agregar el producto Sauce Labs Backpack al carrito.
 - Verificar que el producto aparezca correctamente.
 
 ### Finalización de compra
+
 - Completar los datos del comprador.
 - Continuar con el proceso de compra.
 - Finalizar la compra y verificar el mensaje de confirmación.
@@ -91,14 +107,20 @@ Aplicación: https://www.saucedemo.com/
 - Usuario bloqueado: `locked_out_user`
 - Contraseña de demostración: `secret_sauce`
 
-## 8. Resultados
+## 8. Resultados de ejecución
 
-Las pruebas automatizadas ejecutadas hasta el momento muestran:
+En la última ejecución de las pruebas automatizadas se obtuvieron los siguientes resultados:
 
 - 4 escenarios aprobados.
 - 27 pasos aprobados.
 - 0 pasos fallidos.
 
-## 9. Autor
+**Estado:** Ejecución satisfactoria.
+
+## 9. Evidencias
+
+Las capturas de pantalla de las pruebas ejecutadas se encuentran almacenadas en la carpeta `evidencias/`.
+
+## 10. Autor
 
 Proyecto desarrollado como parte del desafío de automatización de pruebas QA.
